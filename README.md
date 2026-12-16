@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Mercari Item API](#mercari-item-api) | `/v2/mercari/item` | 1 | Retrieve one Mercari listing, including title, price, currency, photos, and the storefront region. |
-| [Mercari Search API](#mercari-search-api) | `/v2/mercari/search` | 1 | Search Mercari listings and return titles, prices, photos, and the next page token. |
+| [Mercari Item API](#mercari-item-api) | `/v2/mercari/item` | 100 | Retrieve one Mercari listing, including title, price, currency, photos, and the storefront region. |
+| [Mercari Search API](#mercari-search-api) | `/v2/mercari/search` | 200 | Search Mercari listings and return titles, prices, photos, and the next page token. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Retrieve one Mercari listing, including title, price, currency, photos, and the storefront region.
 
-`GET | POST https://api.piloterr.com/v2/mercari/item` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mercari/item` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -158,7 +158,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Mercari listings and return titles, prices, photos, and the next page token.
 
-`GET | POST https://api.piloterr.com/v2/mercari/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mercari/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -331,7 +331,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/mercari/item` **1**, `/v2/mercari/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/mercari/item` **100**, `/v2/mercari/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Mercari API return?
 
