@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'https://japan.us.mercari.com/en/search?keyword=dz',
+    'query' => 'nintendo switch',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/mercari/search?' . $params);

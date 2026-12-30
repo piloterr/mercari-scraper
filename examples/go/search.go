@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://japan.us.mercari.com/en/search?keyword=dz")
+	params.Set("query", "nintendo switch")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/mercari/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

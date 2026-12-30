@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/mercari/search")
-uri.query = URI.encode_www_form('query' => 'https://japan.us.mercari.com/en/search?keyword=dz')
+uri.query = URI.encode_www_form('query' => 'nintendo switch')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")
